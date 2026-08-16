@@ -1,0 +1,35 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment/secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Face/biometric data
+face_dataset/
+face_encodings.pkl
+temp_face.jpg
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated QR codes
+backend/qrcodes/*
+!backend/qrcodes/.gitkeep
